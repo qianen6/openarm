@@ -1,0 +1,26 @@
+{
+  "mcpServers": {
+    "qtwx-mcp-1": {
+      "command": "node",
+      "args": [
+        "c:/Users/qiane/AppData/Roaming/Cursor/User/workspaceStorage/eba3c7a09fbc38e2c77c1b3a85878693/QingTian.qingtian-v2/runtime/mcp-server/index.mjs"
+      ],
+      "env": {
+        "QINGTIAN_SESSION": "1",
+        "QINGTIAN_QUEUE_ROOT": "c:/Users/qiane/AppData/Roaming/Cursor/User/workspaceStorage/eba3c7a09fbc38e2c77c1b3a85878693/QingTian.qingtian-v2/runtime/messages",
+        "QINGTIAN_RUNTIME_STAMP": "7fdf0242eed3"
+      }
+    },
+    "qtwx-mcp-2": {
+      "command": "node",
+      "args": [
+        "c:/Users/qiane/AppData/Roaming/Cursor/User/workspaceStorage/eba3c7a09fbc38e2c77c1b3a85878693/QingTian.qingtian-v2/runtime/mcp-server/index.mjs"
+      ],
+      "env": {
+        "QINGTIAN_SESSION": "2",
+        "QINGTIAN_QUEUE_ROOT": "c:/Users/qiane/AppData/Roaming/Cursor/User/workspaceStorage/eba3c7a09fbc38e2c77c1b3a85878693/QingTian.qingtian-v2/runtime/messages",
+        "QINGTIAN_RUNTIME_STAMP": "7fdf0242eed3"
+      }
+    }
+  }
+}

@@ -1,0 +1,19 @@
+---
+description: "Session Chat MCP — call reply_and_wait after EVERY response, call wait_for_message on keepalive"
+globs: "**/*"
+alwaysApply: true
+---
+<!-- BEGIN session-chat:managed -->
+# Session Chat Protocol
+
+Connected to `sc-56b0c313e70b7000` MCP.
+
+1. First turn → `wait_for_message()`
+2. Got message → process, reply → `reply_and_wait(text=reply)`
+3. Got `[keepalive]` → `wait_for_message()` silently (NO text output)
+4. NEVER stop. NEVER ask "should I continue?". NEVER end turn without a tool call.
+
+## Team Mode
+- Do NOT use the Task tool to create or delegate to sub-agents.
+- Complete ALL work directly without spawning child agents.
+<!-- END session-chat:managed -->
